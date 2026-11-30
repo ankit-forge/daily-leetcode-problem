@@ -48,3 +48,55 @@ public:
         return nums[n-k];
     }
 };
+
+// leetcode 237. Delete Node in a Linked List
+class Solution {
+public:
+    void deleteNode(ListNode* node) {
+        ListNode* nextNode = node->next;
+        node->val = node->next->val;
+        node->next = node->next->next;
+        delete nextNode;
+    }
+};
+
+// leetcode 876. Middle of the Linked List
+class Solution {
+public:
+    ListNode* middleNode(ListNode* head) {
+        ListNode* temp = head;
+        int count = 0;
+        while(temp != nullptr){
+            count++;
+            temp=temp->next;
+        }
+        ListNode* temp1 = head;
+        for(int i=0;i<count/2;i++){
+            temp1 = temp1->next;
+        }
+        
+        return temp1;
+    }
+};
+
+// gfg Kth from End of Linked List
+class Solution {
+  public:
+    int getKthFromLast(Node* head, int k) {
+        // code here
+        int len = 0;
+        Node* temp = head;
+        while(temp != nullptr){
+            temp =temp->next;
+            len++;
+        }
+        if(k>len || k<0){
+            return -1;
+        }
+        temp = head;
+        for(int i=0;i<len-k;i++){
+            temp=temp->next;
+        }
+        return temp->data;
+    }
+};
