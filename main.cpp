@@ -100,3 +100,76 @@ class Solution {
         return temp->data;
     }
 };
+
+// leetcode 2095. Delete the Middle Node of a Linked List
+/**
+ * Definition for singly-linked list.
+ * struct ListNode {
+ *     int val;
+ *     ListNode *next;
+ *     ListNode() : val(0), next(nullptr) {}
+ *     ListNode(int x) : val(x), next(nullptr) {}
+ *     ListNode(int x, ListNode *next) : val(x), next(next) {}
+ * };
+ */
+class Solution {
+public:
+    ListNode* deleteMiddle(ListNode* head) {
+        if(head == nullptr || head->next == nullptr){
+            return nullptr;
+        }
+        ListNode* slow = head;
+        ListNode* fast = head;
+        ListNode* prev = nullptr;
+        while(fast != nullptr && fast->next != nullptr){
+            prev = slow;
+            slow = slow->next;
+            fast = fast->next->next;
+        }
+        ListNode* del = slow;
+        prev->next = slow->next;
+        delete del;
+        return head;
+        
+    }
+};
+
+// leetcode 1721. Swapping Nodes in a Linked List
+
+/**
+ * Definition for singly-linked list.
+ * struct ListNode {
+ *     int val;
+ *     ListNode *next;
+ *     ListNode() : val(0), next(nullptr) {}
+ *     ListNode(int x) : val(x), next(nullptr) {}
+ *     ListNode(int x, ListNode *next) : val(x), next(next) {}
+ * };
+ */
+class Solution {
+public:
+    ListNode* swapNodes(ListNode* head, int k) {
+        if(head == nullptr){
+            return nullptr;
+        }
+        if(head->next == nullptr){
+            return head;
+        }
+        ListNode* temp2 = head;
+        int count = 0;
+        while(temp2 != nullptr){
+            temp2 = temp2->next;
+            count++;
+        }
+        ListNode* temp = head;
+        for(int i=0;i<k-1;i++){
+            temp=temp->next;
+        }
+        ListNode* temp1 = head;
+        for(int i=0;i<count-k;i++){
+            temp1 = temp1->next;
+        }
+        swap(temp->val,temp1->val);
+        return head;
+    }
+};
