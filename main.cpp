@@ -253,3 +253,122 @@ public:
         return ans; // Return the reversed number
     }
 };
+
+// leetcode 160. Intersection of Two Linked Lists
+
+class Solution {
+public:
+    ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {
+        ListNode* temp1 = headA;
+        ListNode* temp2 = headB;
+        int len1 = 0;
+        int len2 = 0;
+        while(temp1 != NULL){
+            len1++;
+            temp1 = temp1->next;
+        }while(temp2 != NULL){
+            len2++;
+            temp2 = temp2->next;
+        }
+        temp1 = headA;
+        temp2 = headB;
+        int diff = abs(len1 - len2);
+        if(len1 > len2){
+            for(int i = 0;i < diff;i++){
+                temp1 = temp1->next;
+            }
+        }else{
+            for(int i = 0;i < diff;i++){
+                temp2 = temp2->next;
+            }
+        }
+        while(temp1 != temp2){
+            temp1 = temp1->next;
+            temp2 = temp2->next;
+        }
+        return temp1;
+    }
+};
+
+// leetcode 83. Remove Duplicates from Sorted List
+
+class Solution {
+public:
+    ListNode* deleteDuplicates(ListNode* head) {
+        ListNode* i = head;
+        ListNode* j = head;
+        while(j != NULL){
+            if(i->val == j->val) j = j->next;
+            else{
+                i->next = j;
+                i = j;
+            }
+        }
+        if(i != NULL) i->next = NULL;
+        return head;
+    }
+};
+
+// leetcode 61. Rotate List
+
+class Solution {
+public:
+    int length(ListNode* head){
+        int len = 0;
+        ListNode* temp = head;
+        while(temp != NULL){
+            len++;
+            temp = temp->next;
+        }
+        return len;
+    }
+    ListNode* rotateRight(ListNode* head, int k) {
+        if(head == NULL || head->next == NULL){
+            return head;
+        }
+        int n = length(head);
+        k = k%n;
+        if(k == 0){
+            return head;
+        }
+        ListNode* a = NULL;
+        ListNode* b = NULL;
+        ListNode* c = NULL;
+        ListNode* temp = head;
+        for(int i=1;i<=n;i++){
+            if(i == n-k) a = temp;
+            if(i == n-k+1) b = temp;
+            if(i == n) c = temp;
+            temp = temp->next;
+        }
+        a->next = NULL;
+        c->next = head;
+        return b;
+    }
+};
+
+// leetcode 82. Remove Duplicates from Sorted List II
+
+class Solution {
+public:
+    ListNode* deleteDuplicates(ListNode* head) {
+        ListNode* dummy = new ListNode(-1);
+        ListNode* temp1 = head;
+        ListNode* temp2 = dummy;
+        while(temp1 != nullptr){
+            ListNode* x = temp1->next;
+            if(x != nullptr && temp1->val == x->val){
+                while(x != nullptr && x->val == temp1->val){
+                    x = x->next;
+                }
+                temp1 = x;
+            }else{
+                temp2->next = temp1;
+                temp2 = temp1;
+                temp1 = temp1->next;
+            }
+        }
+        temp2->next = nullptr;
+        return dummy->next;
+    }
+};
