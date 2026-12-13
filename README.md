@@ -4,9 +4,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0029-divide-two-integers) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0029-divide-two-integers) |
+## Hash Table
+|  |
+| ------- |
+| [0012-integer-to-roman](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0012-integer-to-roman) |
+## String
+|  |
+| ------- |
+| [0012-integer-to-roman](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0012-integer-to-roman) |
 <!---LeetCode Topics End-->
