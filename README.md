@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [2326-spiral-matrix-iv](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/2326-spiral-matrix-iv) |
 ## Two Pointers
 |  |
 | ------- |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0023-merge-k-sorted-lists) |
+| [2326-spiral-matrix-iv](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/2326-spiral-matrix-iv) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -62,4 +64,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0023-merge-k-sorted-lists) |
+## Matrix
+|  |
+| ------- |
+| [2326-spiral-matrix-iv](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/2326-spiral-matrix-iv) |
+## Simulation
+|  |
+| ------- |
+| [2326-spiral-matrix-iv](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/2326-spiral-matrix-iv) |
 <!---LeetCode Topics End-->
