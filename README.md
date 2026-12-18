@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0029-divide-two-integers) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2326-spiral-matrix-iv](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/2326-spiral-matrix-iv) |
 ## Two Pointers
 |  |
@@ -71,5 +73,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2326-spiral-matrix-iv](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/2326-spiral-matrix-iv) |
+## Recursion
+|  |
+| ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/1823-find-the-winner-of-the-circular-game) |
+## Queue
+|  |
+| ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/1823-find-the-winner-of-the-circular-game) |
 <!---LeetCode Topics End-->
