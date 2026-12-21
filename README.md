@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0012-integer-to-roman) |
+| [0649-dota2-senate](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0649-dota2-senate) |
 ## Tree
 |  |
 | ------- |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0649-dota2-senate](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0649-dota2-senate) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Binary Search Tree
 |  |
@@ -109,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0973-k-closest-points-to-origin) |
+## Greedy
+|  |
+| ------- |
+| [0649-dota2-senate](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0649-dota2-senate) |
 <!---LeetCode Topics End-->
