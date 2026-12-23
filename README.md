@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0973-k-closest-points-to-origin](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/1046-last-stone-weight) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0950-reveal-cards-in-increasing-order](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2326-spiral-matrix-iv](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/2326-spiral-matrix-iv) |
 ## Recursion
@@ -92,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0649-dota2-senate](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0649-dota2-senate) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Binary Search Tree
 |  |
@@ -104,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0950-reveal-cards-in-increasing-order](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0973-k-closest-points-to-origin](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0973-k-closest-points-to-origin) |
 ## Quickselect
 |  |
