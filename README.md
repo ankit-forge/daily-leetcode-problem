@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0029-divide-two-integers) |
+| [0066-plus-one](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0066-plus-one) |
 | [0973-k-closest-points-to-origin](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0973-k-closest-points-to-origin) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Bit Manipulation
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0066-plus-one) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0950-reveal-cards-in-increasing-order) |
 | [0973-k-closest-points-to-origin](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0973-k-closest-points-to-origin) |
