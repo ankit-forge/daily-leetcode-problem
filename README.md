@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/0973-k-closest-points-to-origin) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2235-add-two-integers](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/2235-add-two-integers) |
+| [2652-sum-multiples](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/2769-find-the-maximum-achievable-number) |
 ## Bit Manipulation
 |  |
