@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2235-add-two-integers](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/2235-add-two-integers) |
 | [2652-sum-multiples](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/2769-find-the-maximum-achievable-number) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/3232-find-if-digit-game-can-be-won) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1929-concatenation-of-array](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/1929-concatenation-of-array) |
 | [2326-spiral-matrix-iv](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/2326-spiral-matrix-iv) |
+| [3232-find-if-digit-game-can-be-won](https://github.com/ankit-forge/daily-leetcode-problem/tree/master/3232-find-if-digit-game-can-be-won) |
 ## Two Pointers
 |  |
 | ------- |
